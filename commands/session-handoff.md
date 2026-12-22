@@ -39,7 +39,7 @@ not continuing the work; it does not breach this stop.)
 
 ## Workflow
 
-### Step 1 — Gather context (silent, no output yet)
+### Step 1 — Gather context
 
 Synthesize from THIS session only — no history audit (`git log`, `git diff HEAD~n`) and
 no broad filesystem sweep. The read-only status/branch calls below are fine:
@@ -82,7 +82,8 @@ no broad filesystem sweep. The read-only status/branch calls below are fine:
 - If this session used superpowers `brainstorming` / `writing-plans`, their **committed**
   spec/plan live under `docs/superpowers/specs/` and `docs/superpowers/plans/` — you know
   them from this session, so record their absolute paths (for the Reference section and
-  Step 7b). Don't sweep for them.
+  Step 7b). If the project keeps its specs elsewhere (its `CLAUDE.md` says where, e.g.
+  `.scratch/<feature>/spec.md`), record those paths instead. Don't sweep for them.
 - Unresolved questions raised this session.
 
 ### Step 2 — Determine topic + sequence

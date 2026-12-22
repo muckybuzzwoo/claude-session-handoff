@@ -3,6 +3,14 @@
 All notable changes to the `/session-handoff` + `/session-resume` commands.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/); versions follow semver.
 
+## [Unreleased]
+
+### Changed
+
+- `/session-handoff` Step 1: the heading no longer asks for silence while gathering context.
+- `/session-handoff` Step 1: spec paths are also recorded when a project keeps its specs outside
+  `docs/superpowers/`.
+
 ## [0.4.10] — 2026-11-23
 
 Three history notes removed from `/session-resume`. No behaviour change, no `Format:` jump.
